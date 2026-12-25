@@ -100,7 +100,7 @@ SUBE-transit-analytics/
 │       ├── fare_hikes.yaml      # Fare hike history 2016–2026 — used as ML regressors
 │       └── holidays.yaml        # Argentine national holidays 2020–2026 (134 entries)
 │
-├── tests/                       # pytest suite — 360+ tests, no network calls
+├── tests/                       # pytest suite — 390+ tests, no network calls
 │   ├── conftest.py
 │   ├── test_config.py
 │   ├── test_clean.py
@@ -204,7 +204,7 @@ The counterfactual — what ridership would have been without the shock — is c
 | Forecasting | `prophet` | Meta's time series library |
 | Dashboard | `Streamlit` + `Plotly` | 7 tabs, bilingual, historical data from 2013 |
 | Logging | `loguru` | Rotating daily log files |
-| Testing | `pytest` | 340+ tests, fully mocked network |
+| Testing | `pytest` | 390+ tests, fully mocked network |
 | Dependency management | `uv` + `pyproject.toml` | |
 | Automation | GitHub Actions | Daily pipeline run |
 
